@@ -1,4 +1,7 @@
-# Discover Cambodia Travel
+# SAST_Discover_Cambodia_Travel_Lab
+This is a testing project of SST at 14-Dec-2026
+
+## Discover Cambodia Travel
 Fictional tourism website for secure software development training. Contains intentional SQL injection and reflected XSS. No real customer data, bookings or payments. Run locally or in an access-restricted training environment only; do not expose the vulnerable application publicly.
 
 ## Run
